@@ -51,9 +51,10 @@ plot_year <- function(year) {
     #scale_fill_gradient(low = "red", high = "blue", limits = c(min_score, max_score), na.value = "grey") +
     scale_fill_viridis_c(option = "viridis", direction = -1, limits = c(min_score, max_score), na.value = "grey") +
     theme_minimal() +
-    labs(title = paste("World Map of Life Expectancy for Year", year),
+    labs(title = paste("World Map of Life Expectancy by Country for Year", year),
          fill = "Life Expectancy") +
     theme(
+      plot.title = element_text(hjust = 0.5),
       panel.background = element_rect(fill = "white", color = NA),
       plot.background = element_rect(fill = "white", color = NA),
       legend.background = element_rect(fill = "white", color = NA)
